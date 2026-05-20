@@ -16,5 +16,10 @@ namespace MemoryCardGame
         {
             InitializeComponent();
         }
+
+        private void btnCard0_Click(object sender, EventArgs e)
+        {
+            
+        }
     }
 }
